@@ -16,4 +16,6 @@ Refresh after every build:  python3 tools/isodelta.py make orig.iso en.iso delta
 - pacecheck.py  report EN/JP line-start ratios
 
 ## History
-See release/README_v0.9.41.txt for the full changelog up to v0.9.41.
+Latest: release/README_v0.9.42.txt (full changelog). delta/ = v0.9.42 disc.
+
+
