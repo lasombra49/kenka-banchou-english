@@ -16,7 +16,7 @@ Refresh after every build:  python3 tools/isodelta.py make orig.iso en.iso delta
 - pacecheck.py  report EN/JP line-start ratios
 
 ## History
-Latest: release/README_v0.9.43.txt (full changelog). delta/ = v0.9.43 disc. NEVER add a wait after the last character of a line without $ED (game prints 3-digit ones literally) - leading waits only.
+Latest: release/README_v0.9.43.txt (full changelog). delta/ = v0.9.41 disc (42/43 reverted, see below). NEVER add a wait after the last character of a line without $ED (game prints 3-digit ones literally) - leading waits only.
 
 
 
@@ -25,3 +25,11 @@ Latest: release/README_v0.9.43.txt (full changelog). delta/ = v0.9.43 disc. NEVE
 - Pad: arrows, C=circle(confirm), X=cross, Return=Start. Hotkeys: F1 save state, F10 video capture (records game video+AUDIO at real speed, no sound device needed).
 - ~/.config/PCSX2/inis/PCSX2.ini: Renderer=13 (software); [EmuCore/GS] EnableVideoCapture/EnableAudioCapture.
 - v0.9.43 Motoyama scene (before Goda): all lines print fully, no stray codes (qa/motoyama_v0.9.43_ocr.txt).
+
+## !! v0.9.42 / v0.9.43 cutscene re-pacing REVERTED - current base is v0.9.41 (delta/ = v0.9.41)
+User reverted after v0.9.43 skipped Girl Thug A's line in the intro (00603 line 7).
+Cause: the "lines chain inside a $ED block" model is WRONG. Lines are also advanced by the scene's own events.
+Line 7 got a leading $W224 (would start at frame ~424); the scene moved on to line 8 before it showed, so it was never seen.
+v0.9.42 also printed 3-digit trailing waits literally ("$W224" on screen).
+Rule: do NOT add waits to cutscene lines until the scene event timeline (BCE track section, header u32[4]) is
+understood and every changed scene is checked in a capture with audio. Tools padwait/textfix kept for reference only.
