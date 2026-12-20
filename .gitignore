@@ -4,3 +4,4 @@
 *.zip
 pack_*/
 __pycache__/
+__pycache__/
