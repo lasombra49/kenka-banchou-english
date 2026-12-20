@@ -19,3 +19,9 @@ Refresh after every build:  python3 tools/isodelta.py make orig.iso en.iso delta
 Latest: release/README_v0.9.43.txt (full changelog). delta/ = v0.9.43 disc. NEVER add a wait after the last character of a line without $ED (game prints 3-digit ones literally) - leading waits only.
 
 
+
+## Emulator QA (headless)
+- PCSX2 v2.9.243 AppImage (user's version, save states need it) from GitHub releases; Xvfb :1; qa/xkey.py sends keys via XTEST.
+- Pad: arrows, C=circle(confirm), X=cross, Return=Start. Hotkeys: F1 save state, F10 video capture (records game video+AUDIO at real speed, no sound device needed).
+- ~/.config/PCSX2/inis/PCSX2.ini: Renderer=13 (software); [EmuCore/GS] EnableVideoCapture/EnableAudioCapture.
+- v0.9.43 Motoyama scene (before Goda): all lines print fully, no stray codes (qa/motoyama_v0.9.43_ocr.txt).
