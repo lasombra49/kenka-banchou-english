@@ -1,0 +1,19 @@
+# Kenka Banchou (SLPM-66035) English — working notes
+
+Never commit the ISO or BIOS. Original JP ISO SHA-1: 7d4535b91eca190ad2ec68bda046dd4b511b6f0b
+
+## Rebuild the current English disc
+    python3 tools/isodelta.py apply orig.iso delta/ en.iso      # then sha1sum en.iso == delta/layout.json sha1
+`delta/` = the latest release disc stored as XOR/zlib against the JP ISO (pack entries, ELF, movies, TERM.DAT, TBL, directory sectors).
+Refresh after every build:  python3 tools/isodelta.py make orig.iso en.iso delta/
+
+## Tools
+- iso9660.py  walk(f) -> (path, lba, size, dirrec offset)
+- pack.py     /DATA/BAN_PACK.TBL (hdr 0x10,datsize,count=11465,0 then (off,size) pairs) + BAN_PACK.DAT
+- cutrec.py   cutscene text records: [u32 recsize %16][00 00 00 03][u32 textlen incl NUL][0]{text}\0 pad
+- cuttime.py  timing model: frames = cells * $S (default 8); SJIS char = 1 cell, ASCII/backtick = 0.5, $PS/$PF/$HS/$HF = 3, $Wn adds n; lines chain inside a block until $ED
+- padwait.py  v0.9.42 re-pacing: adds end-of-line $W only (print speed untouched) so each line starts >= 0.95x JP start, never after it
+- pacecheck.py  report EN/JP line-start ratios
+
+## History
+See release/README_v0.9.41.txt for the full changelog up to v0.9.41.

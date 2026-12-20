@@ -1,0 +1,6 @@
+*.iso
+*.bin
+*.ppf
+*.zip
+pack_*/
+__pycache__/
