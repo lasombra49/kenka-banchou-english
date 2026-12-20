@@ -66,14 +66,23 @@ def visend(t):
         elif k == 'N': now += v * S; last = now
     return last
 
+BARE = re.compile(rb'((?:\$W[0-9]+)+)$')
+def tail_ok(old, new):
+    """the wait run after the last character of a line without $ED must stay exactly as it was"""
+    a = BARE.search(old); b = BARE.search(new)
+    return (a.group(1) if a else b'') == (b.group(1) if b else b'')
+
 def try_add(E, new, m, add):
     """add up to `add` frames between line m and m+1 (end of m, else start of m+1, compacting only as far as needed).
     Returns the frames actually added (the largest amount that fits, possibly less than asked)."""
+    # Only as a leading wait on line m+1. A wait after a line's last character with no $ED behind it is printed
+    # literally by the game when it has 3 digits (v0.9.42 showed "$W224" on screen), so ends of lines are never
+    # padded; the Japanese script puts long pauses at the start of the next line too.
     best = (0, None, None)
-    for idx, fn in ((m, pad_end), (m + 1, pad_lead)):
+    for idx, fn in ((m + 1, pad_lead),):
         if idx >= len(E): continue
         for base in [new[idx], *compact_steps(new[idx])]:
-            ok = lambda a: fits(E[idx], fn(base, a)) and E[idx][1] - 16 - len(fn(base, a)) - 1 < 16
+            ok = lambda a: fits(E[idx], fn(base, a)) and E[idx][1] - 16 - len(fn(base, a)) - 1 < 16 and tail_ok(E[idx][3], fn(base, a))
             if ok(add): new[idx] = fn(base, add); return add
             lo, hi = 0, add                                # largest a < add that fits (length grows with a)
             while lo < hi:
@@ -122,7 +131,7 @@ def run(pj, pe, out, files=None, hi=HI):
             if any(int(v) > WMAX for v in re.findall(rb'\$W([0-9]+)', t)):
                 for base in [t, *compact_steps(t)]:
                     c = re.sub(rb'\$W([0-9]+)', lambda m: wcode(int(m.group(1))) if int(m.group(1)) > WMAX else m.group(0), base)
-                    if fits(E[i], c) and E[i][1] - 17 - len(c) < 16: new[i] = c; break
+                    if fits(E[i], c) and E[i][1] - 17 - len(c) < 16 and (tail_ok(t, c) or t.endswith(b'$ED')): new[i] = c; break
                 else: rep.append((f, i, None, 'WMAX'))
         changed = False
         for e, t in zip(E, new):

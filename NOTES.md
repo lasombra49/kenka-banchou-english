@@ -16,6 +16,6 @@ Refresh after every build:  python3 tools/isodelta.py make orig.iso en.iso delta
 - pacecheck.py  report EN/JP line-start ratios
 
 ## History
-Latest: release/README_v0.9.42.txt (full changelog). delta/ = v0.9.42 disc.
+Latest: release/README_v0.9.43.txt (full changelog). delta/ = v0.9.43 disc. NEVER add a wait after the last character of a line without $ED (game prints 3-digit ones literally) - leading waits only.
 
 
