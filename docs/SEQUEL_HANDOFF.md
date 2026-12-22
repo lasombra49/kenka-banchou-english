@@ -28,7 +28,12 @@ the bancho to beat.
 - **The user's top cutscene priority:** no line skipped and no line cut mid-print. Matching the voice timing comes
   second (see §5).
 
-## 2. Style rules the user approved for KB1 (carry over unless the user says otherwise)
+## 2. Style rules the user approved for KB1 (a starting point, not binding)
+
+The user's guidance for KB2: **choose the style by what fits the sequel best.** Treat the KB1 rules below as
+defaults to weigh, not rules to copy. KB2 has new themes (bike gangs, route-specific factions), and some calls
+(honorifics, which slang stays romanized, how ateji are handled) may go differently. Propose the KB2 style to the
+user with reasons, and keep returning names consistent with KB1 unless there's a good reason to change one.
 
 - **Slang, middle path:** keep only system, title and rank terms romanized: **bancho, shabazo / shabai,
   menchi beam, taiman**. Translate everyday slang into English slang.
