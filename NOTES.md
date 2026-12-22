@@ -40,7 +40,7 @@ understood and every changed scene is checked in a capture with audio. Tools pad
   Verified frame-exact on the intro (qa/intro_v0.9.41_linetimes.txt vs qa/intro_v0.9.44_linetimes.txt, qa/linetimes.py).
 - tools/padclose.py: raises only the wait before $ED so EN closes when JP did (or 3 frames before the next text event).
 - 41 of 2765 lines have no event (game-logic triggered): left alone.
-- delta/ = v0.9.44 test build.
+- delta/ = v0.9.45 test build (v0.9.44 withdrawn: odd-run codes).
 
 ## !! Even half-width run before every code (evenrun.py) - the REAL cause of literal "$W224"/"$" on screen
 The font draws half-width chars in pairs; a $ code is only recognised after an EVEN number of half-width chars

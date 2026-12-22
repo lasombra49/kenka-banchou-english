@@ -1,0 +1,118 @@
+    53     53     68  shown   0.3s  print  0.0s | ca ae Cee
+    83     84    235  shown   2.5s  print  0.0s | 7 / | ' Ce 1 le / | Veil wl _ / { ’ . a _ / sed Tt iC
+   541    659    659  shown   2.0s  print  2.0s | Private railway “Kyokuto Line
+   660    671    866  shown   3.4s  print  0.2s | Private railway “Kyokuto Line”
+   870    935    935  shown   1.1s  print  1.1s | Who coula have imaginec the p
+   936    967    968  shown   0.5s  print  0.5s | Who coula have imajinea the peaceful / Kyokuto
+   969   1009   1010  shown   0.7s  print  0.7s | Who coula have imajinea the peaceful / Kyokuto Line woule one
+  1011   1022   1117  shown   1.8s  print  0.2s | Who coula have imajinea the peaceful / Kyokuto Line woule one cay..
+  1120   1150   1150  shown   0.5s  print  0.5s | Kyokuto Line would one cay... / run rec with blood
+  1151   1154   1275  shown   2.1s  print  0.1s | Kyokuto Line would one cay... / run red with blood!
+  1427   1472   1480  shown   0.9s  print  0.8s | The era: Heisei!
+  1481   1486   1486  shown   0.1s  print  0.1s | The era: Heisei!
+  1489   1489   1564  shown   1.3s  print  0.0s | The era: Heisei!
+  1572   1660   1660  shown   1.5s  print  1.5s | Thuss who let their fist
+  1661   1772   1772  shown   1.9s  print  1.9s | Thuss who let their fists co the talking / ran riot
+  1773   1866   1966  shown   3.2s  print  1.6s | Thuss who let their fists co the talking / ran riot all over town!
+  2048   2097   2097  shown   0.8s  print  0.8s | Thus A: “Gi! What're you loo
+  2098   2139   2214  shown   1.9s  print  0.7s | Thug A: “Oi! What're you lookin’ at'! Huh?!"
+  2244   2274   2274  shown   0.5s  print  0.5s | Thus 6: “Get back here
+  2275   2326   2329  shown   0.9s  print  0.9s | Thus B: “Get back here! |
+  2330   2330   2385  shown   0.9s  print  0.0s | Thus B: "Get back here!” |
+  2515   2570   2570  shown   0.9s  print  0.9s | Thus A: “Don't you care
+  2571   2615   2616  shown   0.8s  print  0.7s | Thus A: “Don't you care mess with / the Koku
+  2617   2658   2667  shown   0.8s  print  0.7s | Thug A: "Don't you care mess with / the Kokushin Alliance!"
+  2668   2668   2735  shown   1.1s  print  0.0s | Thus A: “Don't you Gare mess with | / the Kokushin Alliance!"
+  2829   2883   2884  shown   0.9s  print  0.9s | "The Kokushin Alliance
+  2885   2889   2999  shown   1.9s  print  0.1s | "The Kokushin Alliance”
+  3110   3140   3145  shown   0.6s  print  0.5s | Out of nowhere,
+  3146   3191   3191  shown   0.8s  print  0.8s | Out of nowhere, along the Kyo
+  3192   3220   3220  shown   0.5s  print  0.5s | Out of nowhere, along the Kyokuto Line.
+  3225   3247   3248  shown   0.4s  print  0.4s | Out of nowhere, along the Kyokuto Line. / a myster
+  3249   3258   3258  shown   0.2s  print  0.2s | Out of nowhere, along the Kyokuto Line, / a mysterious
+  3265   3267   3269  shown   0.1s  print  0.0s | Out of nowhere, along the Kyokuto Line. / a mysterious Jang
+  3270   3283   3283  shown   0.2s  print  0.2s | Out of nowhere, along the Kyokuto Line. / a mysterious Jang in black
+  3284   3288   3288  shown   0.1s  print  0.1s | Out of nowhere, along the Kyokuto Line, / a mysterious Jang in black a
+  3297   3303   3304  shown   0.1s  print  0.1s | Out of nowhere, along the Kyokuto Line, / a mysterious Jang in black appeared,
+  3305   3319   3324  shown   0.3s  print  0.2s | Out of nowhere, along the Kyokuto Line, | / a mysterious Jang in black appegrec...
+  3325   3335   3341  shown   0.3s  print  0.2s | Out of nowhere, along the Kyokuto Line, / a mysterious Jang in black appegrec...
+  3342   3372   3372  shown   0.5s  print  0.5s | Out of nowhere, along the Kyokuto Line, / a mysterious Jang in black appegrec...
+  3373   3376   3376  shown   0.1s  print  0.1s | Out of nowhere, along the Kyokuto Line, / a mysterious Jang in black appegrec...
+  3377   3406   3408  shown   0.5s  print  0.5s | Out of nowhere, along the Kyokuto Line, / a mysterious Jang in black appegrec...
+  3413   3417   3417  shown   0.1s  print  0.1s | =_
+  3437   3440   3440  shown   0.1s  print  0.1s | 
+  3449   3452   3452  shown   0.1s  print  0.1s | 
+  3453   3456   3456  shown   0.1s  print  0.1s | 
+  3463   3467   3468  shown   0.1s  print  0.1s | 
+  3471   3476   3477  shown   0.1s  print  0.1s | 
+  3478   3480   3484  shown   0.1s  print  0.0s | 
+  3486   3490   3496  shown   0.2s  print  0.1s | 
+  3503   3505   3507  shown   0.1s  print  0.0s | 
+  3554   3614   3614  shown   1.0s  print  1.0s | Swallowing bij name bancho
+  3615   3739   3740  shown   2.1s  print  2.1s | SHallowing biJ name banchos one by one... / t
+  3741   3824   3824  shown   1.4s  print  1.4s | Swallowing bid name banchos one by one... / they've rapidly sor
+  3825   3859   3859  shown   0.6s  print  0.6s | Swallowing bid name banchos one by one... / they've rapidly spreac their powe
+  3860   3864   3888  shown   0.5s  print  0.1s | Swallowing bid name banchos one by one... / they've rapidly spread their power
+  3891   3919   3919  shown   0.5s  print  0.5s | they ve rapidly spread their power / through violen
+  3920   3944   4095  shown   2.9s  print  0.4s | they ve rapidly spread their power / through violence alone.
+  4098   4168   4168  shown   1.2s  print  1.2s | Girl Thus A: “Don't get ¢
+  4169   4267   4336  shown   2.8s  print  1.6s | Girt Thus A: “Don't get cocky! You usly cow!”
+  4338   4368   4428  shown   1.5s  print  0.5s | Schoolgirl: “Ah!”
+  4648   4766   4766  shown   2.0s  print  2.0s | The Kyokuto Line has become
+  4767   4828   4828  shown   1.0s  print  1.0s | The Kyokuto Line has become / a lawless zone
+  4829   4834   5027  shown   3.3s  print  0.1s | The Kyokuto Line has become / a lawless zone!
+  5029   5233   5233  shown   3.4s  print  3.4s | "Ohhh! Anyone who sets in the way / of
+  5234   5297   5298  shown   1.1s  print  1.1s | "Ohhh! Anyone who sets in the way / of the Kokushin Al
+  5299   5313   5313  shown   0.2s  print  0.2s | "Ohhh! Anyone who Sets in the way / of the Kokushin Allian
+  5317   5317   5322  shown   0.1s  print  0.0s | "Ohhh! Anyone who cets in the way / of the Kokushin Allian
+  5323   5413   5413  shown   1.5s  print  1.5s | "Ohhh! Anyone who sets in the way / of the Kokushin Alliance... Kill ‘em all!
+  5414   5421   5464  shown   0.8s  print  0.1s | "Ohhh! Anyone who sets in the way / of the Kokushin Alliance... kill ‘em all!”
+  5471   5495   5526  shown   0.9s  print  0.4s | Thuss: “Osut" .
+  5527   5527   5559  shown   0.5s  print  0.0s | Thuss: “Osu!” .
+  5593   5677   5678  shown   1.4s  print  1.4s | "Every school ground here
+  5679   5777   5777  shown   1.6s  print  1.6s | "Every school around here belongs to / us, the
+  5778   5833   5834  shown   0.9s  print  0.9s | "Every school around here belongs to / us, the Kokushin Atlians
+  5835   5878   5879  shown   0.7s  print  0.7s | "Every school around here belongs to / us, the Kokushin Alliance! Got it’
+  5880   5894   5895  shown   0.3s  print  0.2s | "Every school around here belongs to / us, the Kokushin Alliance! Got it?!"
+  5896   5896   5976  shown   1.3s  print  0.0s | "Every school grouna here belongs to / us, the Kokushin Alliance! Got it?!"
+  5977   5977   5997  shown   0.3s  print  0.0s | "Every school grouna here belongs to / us, the Kokushin Alliance! Got it?!”
+  6004   6028   6092  shown   1.5s  print  0.4s | Thuss: “Osul”
+  6142   6192   6192  shown   0.8s  print  0.8s | Will someone
+  6193   6208   6208  shown   0.3s  print  0.3s | Will someone
+  6209   6221   6221  shown   0.2s  print  0.2s | Will someone ris
+  6222   6227   6236  shown   0.2s  print  0.1s | Will someone rise up
+  6237   6276   6276  shown   0.7s  print  0.7s | Will someone rise up who can
+  6277   6282   6287  shown   0.2s  print  0.1s | Will someone rise up who can / ce
+  6288   6297   6297  shown   0.2s  print  0.2s | Will someone rise up who can / defeat
+  6298   6351   6351  shown   0.9s  print  0.9s | Will someone rise up who can / cefeat these out
+  6352   6411   6414  shown   1.0s  print  1.0s | Will someone rise up who can / cefeat these outlaws
+  6415   6453   6459  shown   0.7s  print  0.6s | Will someone rise up who can / cefeat these outlaws...7!
+  6460   6497   6502  shown   0.7s  print  0.6s | Will someone rise up who can / cefeat these outlaws...7!
+  6503   6506   6511  shown   0.1s  print  0.1s | Will someone rise up who can / cefeat these outlaws...7!
+  6512   6526   6530  shown   0.3s  print  0.2s | Will someone rise up who can / cefeat these outlaws...7!
+  6531   6531   6537  shown   0.1s  print  0.0s | 
+  6538   6543   6546  shown   0.1s  print  0.1s | Fal = / "
+  6547   6550   6556  shown   0.2s  print  0.1s | ell . / "
+  6557   6562   6563  shown   0.1s  print  0.1s | = —_ / "
+  6564   6567   6567  shown   0.1s  print  0.1s | - i -_- / " / Ha
+  6568   6570   6575  shown   0.1s  print  0.0s | " Hq
+  6576   6578   6579  shown   0.1s  print  0.0s | " Hq
+  6580   6583   6587  shown   0.1s  print  0.1s | "Haha |
+  6588   6601   6603  shown   0.3s  print  0.2s | “Hahaha
+  6604   6617   6617  shown   0.2s  print  0.2s | “Hahahaha
+  6618   6623   6623  shown   0.1s  print  0.1s | "Hahahaha
+  6624   6635   6635  shown   0.2s  print  0.2s | * Hahahahah I
+  6636   6642   6642  shown   0.1s  print  0.1s | “Hahahahaha |
+  6643   6651   6654  shown   0.2s  print  0.1s | “Hahahahahaha
+  6655   6659   6660  shown   0.1s  print  0.1s | “Hahahahahaha
+  6661   6666   6668  shown   0.1s  print  0.1s | “Hahahahahaha
+  6669   6682   6683  shown   0.2s  print  0.2s | “Hahahahahaha..
+  6684   6687   6688  shown   0.1s  print  0.1s | "Hahahahahaha...” -
+  6692   6695   6703  shown   0.2s  print  0.1s | "Hahahahahaha...”
+  6704   6707   6708  shown   0.1s  print  0.1s | "Hahahahahaha...” -
+  6712   6715   6715  shown   0.1s  print  0.1s | "Hghghahahaha...” |
+  6716   6731   6731  shown   0.3s  print  0.3s | "Hghahahahaha...”
+  6732   6733   6747  shown   0.3s  print  0.0s | "Hghahahahaha...” .
+  6900   6901   7047  shown   2.5s  print  0.0s | Sancho Kiyonarg 9 sik Aon
+  7277   7331   7604  shown   5.5s  print  0.9s | TiNe OLT TQ Te7I4 Af MA-Zaaa tan / tle wdyl OT 2 réq Nya
+  7605   7605   9489  shown  31.4s  print  0.0s | TiN OLT TQ Te37I4 Af AA-Zaaa tan / tae advil of 2 rear Naa.

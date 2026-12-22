@@ -1,0 +1,148 @@
+   197    198    335  shown   2.3s  print  0.0s | 2 \ a Ww r / FAL / 3 / 4 ~
+   924   1029   1029  shown   1.8s  print  1.8s | Motoyama: “So... you've finally
+  1030   1144   1144  shown   1.9s  print  1.9s | Motoyama: “So... you've finally come this far... / Tanaka
+  1145   1169   1283  shown   2.3s  print  0.4s | Motoyama: “So... you've finally come this far... / Tanaka Yasuo .”
+  1389   1556   1556  shown   2.8s  print  2.8s | Motoyama Keizo, / No. 1 of t
+  1557   1606   1607  shown   0.8s  print  0.8s | Motoyama Keizo. / No. 1 of the Kokushin Alliance
+  1608   1636   1720  shown   1.9s  print  0.5s | Motoyama Keizo. / No. 1 of the Kokushin Alliance's 3i9 For,
+  1723   1746   1746  shown   0.4s  print  0.4s | No. 1 of the Kokushin Alliance's 319 Four, / and Vice Pre
+  1747   1812   1813  shown   1.1s  print  1.1s | No. 1 of the Kokushin Alliance's 319 Four, / and Vice President of the Ko
+  1814   1852   1852  shown   0.6s  print  0.6s | No. 1 of the Kokushin Alliance's 319 Four, / and Vise President of the Kokushin Alliance,
+  1853   1853   1990  shown   2.3s  print  0.0s | No. 1 of the Kokushin Alliance's 319 Four, / and Vise President of the Kokushin Alliance.
+  1993   2011   2011  shown   0.3s  print  0.3s | and Vice Presiaent of the Kokushin Alliance. / Until Koku
+  2012   2056   2056  shown   0.7s  print  0.7s | and Vice Presiaent of the Kokushin Alliance. / Until Kokushin Alliance Pres
+  2057   2135   2135  shown   1.3s  print  1.3s | and Vice Presiaent of the Kokushin Alliance. / Until Kokushin Alliance Presicent Goda ap
+  2136   2150   2151  shown   0.3s  print  0.2s | and Vice Presicent of the Kokushin Alliance. / Until Kokushin Alliance Presicent Goda appeared
+  2152   2153   2239  shown   1.5s  print  0.0s | and Vice Presicent of the Kokushin Alliance. / Until Kokushin Alliance Presicent Goda appeared
+  2242   2260   2261  shown   0.3s  print  0.3s | Until Kokushin Alliance Presicent Goda appeared, / he was cal
+  2262   2358   2358  shown   1.6s  print  1.6s | Until Kokushin Alliance Presicent Goda appeared, / he was called the Kyokuto L
+  2359   2388   2388  shown   0.5s  print  0.5s | Until Kokushin Alliance Presicent Goda gppeared, / he was called the Kyokuto Line's strong
+  2389   2408   2492  shown   1.7s  print  0.3s | Until Kokushin Alliance Presicent Goca appeared, / he was callec the Kyokuto Line's strongest man,
+  2495   2508   2508  shown   0.2s  print  0.2s | he was callec the Kyokuto Line's strongest man. / Legend ;
+  2509   2574   2574  shown   1.1s  print  1.1s | he was callec the Kyokuto Line's strongest man. / Lejend says he beat 45
+  2575   2604   2604  shown   0.5s  print  0.5s | he was callec the Kyokuto Line's strongest man. / Legend says he beat 45 enemy solcie
+  2605   2677   2757  shown   2.5s  print  1.2s | he was called the Kyokuto Line's strongest man. / Lejena says he beat 45 enemy solciers alone
+  2760   2783   2784  shown   0.4s  print  0.4s | Legend says he beat 45 enemy soldiers alone, / and even now
+  2785   2872   2873  shown   1.5s  print  1.5s | Legend says he beat 45 enemy soldiers alone, / and even now, many still whis
+  2874   2882   2930  shown   0.9s  print  0.1s | Legend says he beat 45 enemy soldiers alone, / and even now, many still whisper
+  2933   2956   2956  shown   0.4s  print  0.4s | and even now, many still whisper / that Motoyam
+  2957   2991   2991  shown   0.6s  print  0.6s | and even now, many still whisper / that Motoyama is the stron
+  2992   3001   3054  shown   1.0s  print  0.2s | and even now, many still whisper / that Motoyama is the strongest
+  3057   3116   3116  shown   1.0s  print  1.0s | that Motoyama is the strongest. / He is truly the
+  3117   3141   3141  shown   0.4s  print  0.4s | that Motoyama is the strongest. / He is truly the strongest
+  3142   3161   3304  shown   2.7s  print  0.3s | that Motoyama is the strongest. / He is truly the strongest of men!
+  3314   3425   3425  shown   1.9s  print  1.9s | Yasuo : “You ain't Goda, are
+  3426   3446   3505  shown   1.3s  print  0.3s | Yasuo : “You ain't Goda. are ya?"
+  3513   3626   3627  shown   1.9s  print  1.9s | Motoyama: “Indeed... l'm t
+  3628   3676   3677  shown   0.8s  print  0.8s | Motoyama: “Indeed... I’m the Kokushin Alliance
+  3678   3732   3732  shown   0.9s  print  0.9s | Motoyama: “Indeed... l’m the Kokushin Alliance's / Vice Pres
+  3733   3815   3819  shown   1.4s  print  1.4s | Motoyama: “Indeed... l’m the Kokushin Alliance's / Vice President, Motoy
+  3820   3871   3871  shown   0.9s  print  0.9s | Motoyama: “Indeed... l’m the Kokushin Alliance's / Vice Presicent, Motoyama Keizo.”
+  3872   3874   3938  shown   1.1s  print  0.0s | Motoyama: “Indeed... l’m the Kokushin Alliance's / Vice Presicent, Motoyama Keizo."
+  3948   4076   4077  shown   2.2s  print  2.1s | Yasuo : “So No. 2 finally sho
+  4078   4259   4259  shown   3.0s  print  3.0s | Yasuo : “So No. 2 finally shows up. / | was jettin
+  4260   4382   4383  shown   2.1s  print  2.0s | Yasuo : “So No. 2 finally shows up. / | was gettin’ sick of fightin
+  4384   4431   4515  shown   2.2s  print  0.8s | Yasuo : “So No. 2 finally shows up. / | was Jettin’ sick of fightin’ small fry.”
+  4524   4650   4651  shown   2.1s  print  2.1s | Motoyama: “Qh... / You ¢3
+  4652   4704   4704  shown   0.9s  print  0.9s | Motoyama: “Qh... / You call even Iwaya smal
+  4705   4848   4853  shown   2.5s  print  2.4s | Motoyama: “Qh... / You call even lwaya small fry... Quite a m
+  4854   4866   4966  shown   1.9s  print  0.2s | Motoyama: “Qh... / You call even Iwaya small fry... Quite a man..,”
+  4983   5068   5068  shown   1.4s  print  1.4s | Yasuo : “It means you Kokushin Altia
+  5069   5170   5170  shown   1.7s  print  1.7s | Yasuo : “It means you Kokushin Alliance cunks / are @a fr
+  5171   5200   5200  shown   0.5s  print  0.5s | Yasuo : “It means you Kokushin Alliance cunks / are a pile of Sarbaé
+  5201   5205   5323  shown   2.0s  print  0.1s | Yasuo : “It means you Kokushin Alliance cunks / are a pile of Gatbace.
+  5326   5359   5359  shown   0.6s  print  0.6s | are a pile of Jarbace. / You re Gonna réj
+  5360   5479   5479  shown   2.0s  print  2.0s | are a pile of Jarbace. / You re Sonna regret makin me
+  5480   5504   5505  shown   0.4s  print  0.4s | are a pile of Jarbace. / You re Gonna regret makin’ me your enem
+  5506   5509   5579  shown   1.2s  print  0.1s | are a pile of Jarbace. / You re Gonna rejret makin’ me your enemy.
+  5582   5610   5610  shown   0.5s  print  0.5s | You're Gonna regret makin’ me your enemy, / Ain't that rig
+  5611   5683   5683  shown   1.2s  print  1.2s | You're Gonna regret makin’ me your enemy, / Ain't that right, Mr. Vice Fre
+  5684   5703   5774  shown   1.5s  print  0.3s | You're Gonna rejret makin’ me your enemy, / Ain't that right, Mr. Vice Presicent:
+  5781   5825   5825  shown   0.7s  print  0.7s | Motoyama: “We of the Kok
+  5826   5894   5895  shown   1.2s  print  1.1s | Motoyama: “We of the Kokushin Alliance / are on
+  5896   5926   5927  shown   0.5s  print  0.5s | Motoyama: “We of the Kokushin Alliance / are on the brink of de
+  5928   5946   6072  shown   2.4s  print  0.3s | Motoyama: “We of the Kokushin Alliance / are on the brink of destruction,
+  6075   6126   6126  shown   0.9s  print  0.9s | are on the brink of destruction... / But that's on
+  6127   6154   6244  shown   2.0s  print  0.5s | are on the brink of destruction... / But that's only for now...
+  6247   6269   6269  shown   0.4s  print  0.4s | But that's only for now... / As long as the
+  6270   6297   6297  shown   0.5s  print  0.5s | But that's only for now... / As long as the President and
+  6298   6317   6379  shown   1.4s  print  0.3s | But that's only for now... / As long as the President and | remain,
+  6382   6404   6405  shown   0.4s  print  0.4s | As long as the Presicent anc | remain, / the Kokushin A
+  6406   6494   6494  shown   1.5s  print  1.5s | As long as the Presicent anc | remain, / the Kokushin Alliance san rig
+  6495   6547   6657  shown   2.7s  print  0.9s | As long as the Presicent anc | remain, / the Kokushin Alliance can rise again...”
+  6667   6839   6839  shown   2.9s  print  2.9s | Yasuo : “Only if you anc Goaga can
+  6840   7094   7094  shown   4.2s  print  4.2s | Yasuo : “Only if you anc Goda can crush me, huh? / Give it a shot
+  7095   7101   7167  shown   1.2s  print  0.1s | Yasuo : “Only if you anc Goda can crush me, huh? / Give it a shot.”
+  7176   7248   7248  shown   1.2s  print  1.2s | Motoyama: “It seems you've
+  7249   7332   7332  shown   1.4s  print  1.4s | Motoyama: “It seems you've never fousht some
+  7333   7386   7386  shown   0.9s  print  0.9s | Motoyama: “It seems you've never foucht someone / stro
+  7387   7428   7429  shown   0.7s  print  0.7s | Motoyama: “It seems you've never foucht someone / stronger than your
+  7430   7446   7577  shown   2.5s  print  0.3s | Motoyama: “It seems you've never foucht someone / stronger than yourself,,
+  7580   7614   7614  shown   0.6s  print  0.6s | stronger than yourself... / Stanaing befor
+  7615   7692   7692  shown   1.3s  print  1.3s | stronger than yourself... / Standing before me, you don't
+  7693   7710   7745  shown   0.9s  print  0.3s | stronger than yourself... / Standing before me, you don't show
+  7748   7776   7776  shown   0.5s  print  0.5s | Standing before me, you don't show / the slightes
+  7777   7818   7818  shown   0.7s  print  0.7s | Standing before me, you don't show / the slightest trace of fea
+  7819   7830   7907  shown   1.5s  print  0.2s | Standing before me, you don't show / the slightest trace of fear.”
+  7918   8144   8144  shown   3.8s  print  3.8s | Yasuo : “Motoyama, was it... Cut the
+  8145   8268   8268  shown   2.1s  print  2.1s | Yasuo : “Motoyama, was it... Cut the crap, / let's sett
+  8269   8324   8332  shown   1.1s  print  0.9s | Yasuo : “Motoyama, was it... Cut the crap, / let's settle this quick,
+  8333   8333   8429  shown   1.6s  print  0.0s | Yasuo : “Motoyama, was it... Cut the crap, / let's settle this quick...
+  8432   8576   8576  shown   2.4s  print  2.4s | let's settle this quick... / After you, | sti
+  8577   8654   8661  shown   1.4s  print  1.3s | let's settle this quick... / After you, | still cotta f19
+  8662   8702   8702  shown   0.7s  print  0.7s | let's settle this quick... / After you, | still sotta fight Goda too,
+  8703   8710   8796  shown   1.6s  print  0.1s | let's settle this quick... / After you, | still cotta fight Goda too.”
+  8805   8937   8937  shown   2.2s  print  2.2s | Motoyama: “Il see... / Richt
+  8938   9021   9021  shown   1.4s  print  1.4s | Motoyama: “Il see... / Richt now, l’m not even
+  9022   9057   9057  shown   0.6s  print  0.6s | Motoyama: “Il see... / Richt now, I’m not even on your raca
+  9058   9063   9158  shown   1.7s  print  0.1s | Motoyama: “I see... . / Richt now, |’m not even on your racar.
+  9161   9231   9231  shown   1.2s  print  1.2s | Right now, |’m not even On your racar. / Youve mace qui
+  9232   9273   9273  shown   0.7s  print  0.7s | Right now, I’m not even On your racar. / You ve mace quite the fool of
+  9274   9291   9386  shown   1.9s  print  0.3s | Right now, |'m not even On your racar. / You ve mace quite the fool of me...
+  9389   9501   9501  shown   1.9s  print  1.9s | You've mace quite the fool of me... / Very well... lll ma
+  9502   9537   9537  shown   0.6s  print  0.6s | You've mace quite the fool of me... / Very welt... |‘ll make you regre
+  9538   9555   9655  shown   2.0s  print  0.3s | You've mace quite the fool of me... / Very well... |‘ll make you regret it.”
+  9666   9762   9762  shown   1.6s  print  1.6s | Yasuo : “Finally ready to
+  9763   9894   9894  shown   2.2s  print  2.2s | Yasuo : “Finally ready to start: / Been waitin’
+  9895   9962  10052  shown   2.6s  print  1.1s | Yasuo : “Finally ready to start: / Been waitin’, old man,’
+ 10160  10164  10164  shown   0.1s  print  0.1s | a -_
+ 10166  10169  10169  shown   0.1s  print  0.1s | 
+ 10170  10179  10218  shown   0.8s  print  0.2s | 
+ 10278  10279  10525  shown   4.1s  print  0.0s | Yt / “it / 0 / uy / fil : / 3 / Ho
+ 10567  10941  10941  shown   6.2s  print  6.2s | rink Motoke,2o
+ 10942  10948  10948  shown   0.1s  print  0.1s | quem
+ 10960  10963  10963  shown   0.1s  print  0.1s | i / - We tel ae / rank “oTohe wn
+ 10964  11024  11025  shown   1.0s  print  1.0s | . / at / : MO / iv / cor, / & / 20
+ 11031  11034  11034  shown   0.1s  print  0.1s | mank Mot / Votoke:zo
+ 11041  11048  11048  shown   0.1s  print  0.1s | zane “otoke:2a
+ 11060  11072  11072  shown   0.2s  print  0.2s | EE / " / a / te / . MO / toh. / i / 20
+ 11073  11086  11086  shown   0.2s  print  0.2s | -— man Motohe:2e
+ 11093  11223  11225  shown   2.2s  print  2.2s | rink MotoKe:20
+ 11226  11232  11232  shown   0.1s  print  0.1s | 
+ 11244  11247  11247  shown   0.1s  print  0.1s | SS — / - eo rs / mae Motobe 0
+ 11248  11320  11320  shown   1.2s  print  1.2s | mae Motoke:ce
+ 11325  11329  11329  shown   0.1s  print  0.1s | ——— — / FU / 1s / , MG / We / cob. / we / 20
+ 11341  11356  11356  shown   0.3s  print  0.3s | EE / * / 2 / "4 / . MO / reel / ra / 0
+ 11357  11372  11372  shown   0.3s  print  0.3s | ~~ mae Matoke:ce
+ 11377  11377  11479  shown   1.7s  print  0.0s | . oe = ' i ® _ / : ma. “OTOKE ZO
+ 11480  11507  11509  shown   0.5s  print  0.5s | mink Motoke:zo
+ 11510  11516  11516  shown   0.1s  print  0.1s | wf ye. or aoe
+ 11528  11531  11531  shown   0.1s  print  0.1s | - th dpe / mae Marake.20
+ 11532  11604  11604  shown   1.2s  print  1.2s | —_ 1 i . / main Matoke:ce
+ 11605  11608  11608  shown   0.1s  print  0.1s | ~~ wank “otoke: co
+ 11609  11613  11613  shown   0.1s  print  0.1s | — eee I Votoke:z0
+ 11625  11640  11640  shown   0.3s  print  0.3s | mak “otoke:co
+ 11641  11645  11645  shown   0.1s  print  0.1s | wv xan. Yotoke: 20
+ 11646  11649  11649  shown   0.1s  print  0.1s | bd mank “otoke:co
+ 11651  11654  11654  shown   0.1s  print  0.1s | ———— / Yr / mall / re / CM / 7 / cob. / e / me)
+ 11661  11678  11678  shown   0.3s  print  0.3s | _—— / _—_ / ry! / re / 7M / 7 / cob. / im / mae)
+ 11679  11691  11692  shown   0.2s  print  0.2s | rk / <j / Ne / » Mo / toke / 20
+ 11693  11693  13977  shown  38.1s  print  0.0s | i / lye / . MO / tok / a7 / 0)
+ 13978  13978  13986  shown   0.1s  print  0.0s | eink “oi / Voiobe st / Cae
+ 13987  13987  13993  shown   0.1s  print  0.0s | ai Sh ibe te
+ 14563  14563  14566  shown   0.1s  print  0.0s | 
+ 14691  14691  14694  shown   0.1s  print  0.0s | 
+ 14695  14695  14698  shown   0.1s  print  0.0s | *
+ 14699  14699  14702  shown   0.1s  print  0.0s | a
+ 14712  14712  14717  shown   0.1s  print  0.0s | e / 9 / le
+ 15564  15566  18546  shown  49.7s  print  0.0s | F
