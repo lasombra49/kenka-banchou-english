@@ -48,3 +48,9 @@ since the last full-width char / line break. The backtick 0x60 is the filler tha
 codes obey it. v0.9.42 and v0.9.44/45-draft broke it by "folding" backticks into waits. Folding is removed;
 padwait.fits() now rejects any line with odd_codes() > 0. Never delete or add a backtick or ASCII char without re-checking.
 ## v0.9.45: padprint.py - print at the Japanese pace (all $S x k, <=30) with the line done >= 0.75 s before the next event
+
+## Scene jump tool (tools/scenejump.py)
+- BAN_PACK.TBL lives in EE RAM at 0x0038E300 (entries from 0x0038E310). A pnach cheat (EnableCheats = true) rewrites
+  entries 766/767 (Motoyama scene, triggered from qa/states/gate_before_motoyama.p2s, PCSX2 2.9.243) to scene N-1/N.
+- Works: 757 (post-final-fight), 681 (Kikunaga). Froze: 603 (intro: needs the new-game setup; test it from New Game).
+- Trigger from the gate state: Return (close notice), Up 3s, Right 1s, Up 4s, Circle. F10 = capture with audio.
