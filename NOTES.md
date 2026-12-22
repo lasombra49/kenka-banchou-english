@@ -33,3 +33,11 @@ Line 7 got a leading $W224 (would start at frame ~424); the scene moved on to li
 v0.9.42 also printed 3-digit trailing waits literally ("$W224" on screen).
 Rule: do NOT add waits to cutscene lines until the scene event timeline (BCE track section, header u32[4]) is
 understood and every changed scene is checked in a capture with audio. Tools padwait/textfix kept for reference only.
+
+## v0.9.44: cutscene timing DECODED (supersedes the reverted 42/43 approach)
+- tools/textev.py: each line has a scene event (text index + voice id) in the BCE event tracks; it starts there (+ leading $W).
+- Line ending in $ED closes at event + print + all waits; a line without $ED stays until the next text event.
+  Verified frame-exact on the intro (qa/intro_v0.9.41_linetimes.txt vs qa/intro_v0.9.44_linetimes.txt, qa/linetimes.py).
+- tools/padclose.py: raises only the wait before $ED so EN closes when JP did (or 3 frames before the next text event).
+- 41 of 2765 lines have no event (game-logic triggered): left alone.
+- delta/ = v0.9.44 test build.
