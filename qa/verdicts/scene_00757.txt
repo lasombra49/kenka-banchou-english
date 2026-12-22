@@ -1,0 +1,23 @@
+scene 00757 (/home/claude/emu/scene757.mp4): PASS  lines 22, found 22, complete 22, stray $ 0
+  line   0  ok   start +0f  Yasuo: "Hah... hah... hah..."
+  line  11  ok   start +2f  Goda: "Kh!"
+  line   1  ok   start +0f  Yasuo: "Y-you bastard... You still got the strength to get back up...?
+  line  12  ok   start +0f  Goda: "..."
+  line   2  ok   start +0f  Yasuo: "..."
+  line  13  ok   start +19f  Goda: "Nngh!"
+  line   3  ok   start +37f  Yasuo: "!"
+  line  14  ok   start +47f  Goda: "Kh...!"
+  line  15  ok   start -303f  Goda: "It's... my loss..."
+  line   4  ok   start +0f  Yasuo: "..."
+  line  16  ok   start +101f  Goda: "Never again... do I want to trade blows with you..."
+  line   5  ok   start +1f  Yasuo: "Heh... Me neither..."
+  line  17  ok   start +2f  Goda: "Heh heh heh..."
+  line   6  ok   start +0f  Yasuo: "Well then, I'm headin' home..."
+  line   7  ok   start +2f  Yasuo: "Ugh..."
+  line  18  ok   start -1f  Goda: "Since I've lost... I'll never show my face to you people again.
+  line   8  ok   start +1f  Yasuo: "Damn right... I don't ever wanna see your ugly mug again."
+  line  19  ok   start +1f  Goda: "Yeah..."
+  line   9  ok   start +0f  Yasuo: "But y'know..."
+  line  10  ok   start +1f  Yasuo: "...If you get lonely, come find me. I'll go a round with you a
+  line  20  ok   start +17f  Goda: "..."
+  line  21  ok   start -98f  Goda: "Heh..."

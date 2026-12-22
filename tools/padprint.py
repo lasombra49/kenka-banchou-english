@@ -3,7 +3,7 @@
 Uses the measured timing model (see padclose.py / textev.py): a line starts at its scene event (+ leading $W);
 an $ED line closes at event + print + waits; a line without $ED stays until the next text event.
 Per line with exactly one event:
-  limit  = min(Japanese print end, next text event - READ)   (relative to the event; READ = frames the whole line
+  limit  = min(Japanese print end, next text event - READ, next fade end / scene end - READ)   (relative to the event; READ = frames the whole line
            stays readable before the next line replaces it; never later than the Japanese line finished printing,
            since the original is never cut)
   All $S speed codes in the line are scaled by one factor k >= 1 (rounded, each <= 30, the Japanese maximum) so
@@ -12,7 +12,7 @@ Per line with exactly one event:
   which is set so the line still closes when the Japanese one did (or 3 frames before the next text event).
 usage: padprint.py pack_jp pack_en out_dir"""
 import sys, os, re, struct
-sys.path.insert(0, os.path.dirname(__file__)); import cutrec, textev, cuttime as ct
+sys.path.insert(0, os.path.dirname(__file__)); import cutrec, textev, cuttime as ct, scene
 from padwait import wcode, wsum, compact_steps, fits, visend, tail_ok
 READ = 45            # frames (0.75 s) a fully printed line stays up at least, before the next line
 SMAX = 30
@@ -30,6 +30,14 @@ def scale(t, k):
 def set_end(t, frames):
     m = ENDRUN.search(t); return t[:m.start()] + wcode(max(0, int(frames))) + b'$ED'
 
+def deadlines(dj):
+    """scene length (header u32[18]) and the end frames of the fade track(s) (type 0x104): the text box is cleared
+    when a fade ends (measured: scene 779's last line cut at its fade end 9777, scene length 9858)"""
+    L = struct.unpack_from('<I', dj, 72)[0]; ends = [L]
+    for i, sz, ty, ac, n in scene.tracks(dj):
+        if ty == 0x104: ends += [struct.unpack_from('<II', dj, i + 0x30 + k * 0x100)[1] for k in range(n)]
+    return sorted(ends)
+
 def ok(e, c): return fits(e, c) and e[1] - 17 - len(c) < 16
 
 def run(pj, pe, out):
@@ -44,6 +52,7 @@ def run(pj, pe, out):
         for x in textev.events(dj):
             if x[2] >= 0: ev.setdefault(x[2], []).append(x[0])
         starts = sorted(s for v in ev.values() for s in v)
+        dl = deadlines(dj)
         changed = False
         for i, (j, e) in enumerate(zip(J, E)):
             t0 = e[3]
@@ -52,6 +61,8 @@ def run(pj, pe, out):
             isED = bool(ENDRUN.search(t0)) and j[3].endswith(b'$ED')
             limit = visend(j[3]) + lead(j[3])                     # Japanese last character, relative to the event
             if nxt is not None: limit = min(limit, nxt - s - READ)
+            hard = min([x for x in dl if x > s], default=None)          # next fade end / scene end
+            if hard is not None: limit = min(limit, hard - s - READ)
             close = None
             if isED:
                 close = total(j[3]) if nxt is None else min(total(j[3]), nxt - s - 3)

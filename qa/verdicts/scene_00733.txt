@@ -1,0 +1,19 @@
+scene 00733 (/home/claude/emu/scene733.mp4): PASS  lines 18, found 18, complete 18, stray $ 0
+  line   9  ok   start +0f  Yoshino: "I-Isao's..."
+  line  10  ok   start +1f  Yoshino: "Eeeek..."
+  line   0  ok   start -1f  Yasuo: "Oi, Shibahara... That all you got? Hang with me a bit more! C'
+  line   4  ok   start -3f  Shibahara: "Ngh..."
+  line  11  ok   start +2f  Charlie: "Hold it! Please, have mercy on him!"
+  line   5  ok   start -2f  Shibahara: "Ch-Charlie-boy..."
+  line   1  ok   start +1f  Yasuo: "..."
+  line  12  ok   start -1f  Charlie: "Shiba, Shiba is a good guy, honest! The Alliance just got hi
+  line   2  ok   start +0f  Yasuo: "Deep down, you musta had a hunch too. About what kinda guy he 
+  line  13  ok   start +3f  Charlie: "..."
+  line   6  ok   start -1f  Shibahara: "Charlie-boy... He's right... I never thought of you as a f
+  line  14  ok   start +1f  Charlie: "Shiba... I know. Even if it was a lie, you were the first fr
+  line   7  ok   start -1f  Shibahara: "Charlie-boy..."
+  line   3  ok   start +0f  Yasuo: "Whew... Guess I'll head home..."
+  line  15  ok   start +5f  Charlie: "Thanks, pal."
+  line   8  ok   start +1f  Shibahara: "Ch-Charlie-boy... I, I..."
+  line  16  ok   start +2f  Charlie: "It's fine, it's fine..."
+  line  17  ok   start +0f  Charlie's deep, vast, crystal-pure heart saved Shibahara's sick and fi

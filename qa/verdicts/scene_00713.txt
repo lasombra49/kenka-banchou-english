@@ -1,0 +1,11 @@
+scene 00713 (/home/claude/emu/scene713.mp4): PASS  lines 10, found 10, complete 10, stray $ 0
+  line   0  ok   start +0f  Ishida: "Wh... What... What is this guy... A m-monster... that's what 
+  line   3  ok   start +0f  Kinoshita: "Eep..."
+  line   6  ok   start +1f  Yasuo: "Oi, was I shabai?"
+  line   1  ok   start -1f  Ishida: "N-No sir! I wouldn't dream of it!"
+  line   4  ok   start +0f  Kinoshita: "Th-The shabai ones... a-are us!"
+  line   7  ok   start +0f  Yasuo: "I see... Then apologize to me."
+  line   2  ok   start +0f  Ishida & Kinoshita: "W-We're sorry! P-Please, have mercy!"
+  line   8  ok   start -1f  Yasuo: "Then you shabai punks can get lost."
+  line   5  ok   start -1f  Ishida & Kinoshita: "Y-Yes sir! We'll be going!"
+  line   9  ok   start +0f  Having beaten the madman Ishida to a pulp, the bancho has conquered Ku

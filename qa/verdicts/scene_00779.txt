@@ -1,0 +1,27 @@
+scene 00779 (/home/claude/emu/scene779.mp4): CHECK  lines 25, found 25, complete 24, stray $ 1
+  line   9  ok   start +0f  Reina: "Hm? That's obviously Saki, ain't it? Yasuo, be honest. Say 'Ac
+  line   0  ok   start -9f  Yasuo: "Nngh..."
+  line  22  ok   start -9f  Manami: "Phew, that feels better. Hearing Yasuo's type, Manami's total
+  line  10  ok   start -15f  Reina: "Saki! No doubt about it! Yasuo is into you!"
+  line  14  ok   start -10f  Saki: "Wha- but... I mean..."
+  line  11  ok   start -11f  Reina: "C'mon, Yasuo! Say it to her properly! You're so frustrating!"
+  line   1  ok   start -10f  Yasuo: "..."
+  line  15  ok   start -11f  Saki: "Yasuo... don't force yourself... It isn't me... right? I knew i
+  line   2  ok   start -9f  Yasuo: "W-well... Th-that's... y'know! That!"
+  line  12  ok   start -10f  Reina: "'That' tells us nothing! You're tough with guys, but hopeless 
+  line  23  ok   start -10f  Manami: "Reina, let's leave these two alone."
+  line  13  ok   start -8f  Reina: "Y-yeah... Yasuo! Make Saki cry, and I'll never forgive you!"
+  line  16  ok   start -8f  Saki: "Yasuo...?"
+  line   3  ok   start -10f  Yasuo: "..."
+  line  17  ok   start -8f  Saki: "S-sorry! I put you on the spot..."
+  line   4  ok   start -10f  Yasuo: "Nah, I ain't uncomfortable..."
+  line  18  ok   start -10f  Saki: "..."
+  line   5  ok   start -10f  Yasuo: "..."
+  line  19  ok   start -10f  Saki: "I-I... how I feel about you, Yasuo..."
+  line   6  ok   start -8f  Yasuo: "Y-yeah..."
+  line  20  ok   start -12f  Saki: "What about you, Yasuo? I'd like to hear it..."
+  line   7  ok   start -8f  Yasuo: "Y-yeah..."
+  line  21  ok   start -10f  Saki: "..."
+  line   8  ok   start -9f  Yasuo: "Hmmm... J-just for today, let me off the hook!"
+  line  24  CUT  start -8f  Secretly, they felt the same: Yasuo and Saki. Hearing how Saki felt, Y
+  STRAY $ at frame 9180: Secretly, they felt the same: Yasuo and $

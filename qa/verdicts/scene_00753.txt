@@ -1,0 +1,93 @@
+scene 00753 (/home/claude/emu/scene753.mp4): CHECK  lines 86, found 42, complete 38, stray $ 0
+  line   1  ok   start +0f  Yasuo: "Here it is... the final fight..."
+  line  63  ok   start +1f  Motoyama: "Muoooooh!"
+  line  64  ok   start -155f  Motoyama: "Y-You bastards!"
+  line   2  ok   start -156f  Yasuo: "Y-You guys..."
+  line  65  ok   start -152f  Iwaya: "L-Let go!"
+  line  68  ok   start -95f  Hachiya: "Motoyama, Iwaya... Can't you guys believe in your own Presid
+  line   3  ok   start -154f  Yasuo: "H-Hachiya! You sure you're up to this?"
+  line  69  ok   start -155f  Hachiya: "Yeah... Yasuo, you really saved me back then. I owe you one.
+  line   4  ok   start -154f  Yasuo: "Don't mention it."
+  line  70  ok   start -154f  Hachiya: "Yasuo... Leave this to us."
+  line   5  ok   start +558f  Yasuo: "Yeah... Leave it to me."
+  line   0  MISSING  start +558f  Kokushin Alliance President Goda Ryuji Founder of the Kokushin Allianc
+  line   6  ok   start +558f  Yasuo: "So you're Kokushin's President, Goda Ryuji."
+  line  71  ok   start +542f  Goda: "That's right... And you... you're Tanaka Yasuo?"
+  line   7  ok   start +559f  Yasuo: "Yeah."
+  line  72  ok   start +559f  Goda: "You did well to make it this far... I'll give you that much..."
+  line   8  ok   start +559f  Yasuo: "Hmph... Praise from you don't mean squat to me."
+  line  73  ok   start +550f  Goda: "Heh heh heh... I see..."
+  line   9  ok   start +558f  Yasuo: "Today you and Kokushin are finished. You ready?"
+  line  74  ok   start +558f  Goda: "I'm finished? The Alliance is finished? Don't make me laugh. I'
+  line  10  ok   start +559f  Yasuo: "As long as I'm around... I'll never let that happen..."
+  line  75  ok   start +556f  Goda: "What could you possibly do!"
+  line  11  ok   start +559f  Yasuo: "What!?"
+  line  76  ok   start +558f  Goda: "Could you worthless insects ever take great action like I do? A
+  line  12  ok   start +558f  Yasuo: "..."
+  line  77  ok   start +557f  Goda: "Someday, I'll unite every idiot in Japan, not some puny patch a
+  line  13  ok   start +559f  Yasuo: "Quit dreamin'... you piece of crap..."
+  line  78  ok   start +561f  Goda: "What!?"
+  line  14  ok   start +558f  Yasuo: "Great deeds, my foot... Flip Japan upside down, my foot... Don
+  line  79  ok   start +553f  Goda: "What's wrong with that?"
+  line  15  ok   start +567f  Yasuo: "Your very existence, all of it..."
+  line  80  ok   start +576f  Goda: "Heh heh heh... Then crush me, completely, right here and now...
+  line  16  ok   start +559f  Yasuo: "You don't gotta tell me twice..."
+  line  81  ok   start +558f  Goda: "I'll crush you like a bug!"
+  line  17  MISSING  start   Hiroshi: "Raaah!"
+  line  18  MISSING  start   Shinji: "Hyah!"
+  line  19  ok   start -16406f  Otake: "Hrah!"
+  line  20  MISSING  start   Yamada: "Raaah!"
+  line  21  MISSING  start   Yoichi: "Take this!"
+  line  22  MISSING  start   Yoji: "Take this!"
+  line  23  MISSING  start   Takashima: "Hmph!"
+  line  24  MISSING  start   Iijima: "Hyah!"
+  line  25  MISSING  start   Mochida: "Nngh!"
+  line  26  MISSING  start   Sakaguchi: "Nnnngh!"
+  line  27  MISSING  start   Charlie: "Hmph!"
+  line  28  MISSING  start   Oyamada: "Rah!"
+  line  40  MISSING  start   Hiroshi: "Raaah!"
+  line  41  MISSING  start   Shinji: "Hyah!"
+  line  42  ok   start -18281f  Otake: "Hrah!"
+  line  43  MISSING  start   Yamada: "Raaah!"
+  line  44  MISSING  start   Yoichi: "Take this!"
+  line  45  MISSING  start   Yoji: "Take this!"
+  line  46  MISSING  start   Takashima: "Hmph!"
+  line  47  MISSING  start   Iijima: "Hyah!"
+  line  48  MISSING  start   Mochida: "Nngh!"
+  line  49  MISSING  start   Sakaguchi: "Nnnngh!"
+  line  50  MISSING  start   Charlie: "Hmph!"
+  line  51  MISSING  start   Oyamada: "Rah!"
+  line  66  ok   start -19419f  Otake: "Hrah!"
+  line  82  MISSING  start   Hiroshi: "Raaah!"
+  line  84  MISSING  start   Shinji: "Hyaaah!"
+  line  85  MISSING  start   Shinji: "No way you lose, boss! Give it all you got, man!"
+  line  83  MISSING  start   Hiroshi: "You can't lose, Yasuo! We're countin' on you!"
+  line  67  ok   start -17860f  Otake: "You'll win fer sure, Yasuo, now get in there an' show 'em some
+  line  52  MISSING  start   Hiroshi: "You can't lose, Yasuo! We're countin' on you!"
+  line  53  MISSING  start   Shinji: "No way you lose, boss! Give it all you got, man!"
+  line  54  ok   start -18840f  Otake: "You'll win fer sure, Yasuo, now get in there an' show 'em some
+  line  55  MISSING  start   Yamada: "You can take him! Get fired up and go!"
+  line  56  MISSING  start   Yoichi: "You can take that guy down! Raise hell for Hachiya too, will 
+  line  57  MISSING  start   Yoji: "You can take that guy down! Raise hell for Hachiya too!"
+  line  58  MISSING  start   Takashima: "You'll pull it off, chief! I'm prayin' for ya!"
+  line  59  MISSING  start   Iijima: "Yasuo, you can beat him! Go get 'im, hooon!"
+  line  60  CUT  start   Mochida: "You'll win for sure! I'm countin' on ya!"
+  line  61  CUT  start   Sakaguchi: "You'll win for sure! I'm countin' on ya!"
+  line  62  MISSING  start   Charlie: "Ya got this, pal! I guarantee it!"
+  line  29  MISSING  start   Hiroshi: "You can't lose, Yasuo! We're countin' on you!"
+  line  30  MISSING  start   Shinji: "No way you lose, boss! Give it all you got, man!"
+  line  31  MISSING  start   Otake: "Yasuo, ya can't lose, so get fired up an' go get 'im!"
+  line  32  MISSING  start   Yamada: "You can take him! Get fired up and go!"
+  line  33  MISSING  start   Yoichi: "You can take him! Give him hell for Hachiya too!"
+  line  34  MISSING  start   Yoji: "You can take him! Give him hell for Hachiya too!"
+  line  35  MISSING  start   Takashima: "You'll pull it off, boss! I'm prayin' for ya!"
+  line  36  MISSING  start   Iijima: "Yasuo, you can beat him! Do your best, sweetie!"
+  line  37  CUT  start   Mochida: "You'll win for sure! I'm countin' on ya!"
+  line  38  CUT  start   Sakaguchi: "You'll win for sure! I'm countin' on ya!"
+  line  39  MISSING  start   Charlie: "Ya got this, pal! I guarantee it!"
+MANUAL REVIEW: PASS.
+  - line 0 (scrolling title card "Kokushin Alliance President Goda Ryuji ... the worst of men.") shown in full,
+    frames 6930-8499 (checked in qa linetimes output); the automatic matcher can't match scrolling text.
+  - lines 17-62: crew-member lines, shown only for crew the player has. This save's crew is Otake only:
+    his lines 19/42/66 ("Hrah!") and 54/67 ("You'll win fer sure, Yasuo...") appear in full. Others correctly absent.
+  - start offsets: constant +558f after line 70 = a loading pause inside the scene; spacing between lines exact.
