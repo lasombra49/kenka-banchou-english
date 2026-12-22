@@ -1,4 +1,4 @@
-scene 00779 (/home/claude/emu/scene779.mp4): CHECK  lines 25, found 25, complete 24, stray $ 1
+scene 00779 (/home/claude/emu/scene779b.mp4): CHECK  lines 25, found 25, complete 24, stray $ 1
   line   9  ok   start +0f  Reina: "Hm? That's obviously Saki, ain't it? Yasuo, be honest. Say 'Ac
   line   0  ok   start -9f  Yasuo: "Nngh..."
   line  22  ok   start -9f  Manami: "Phew, that feels better. Hearing Yasuo's type, Manami's total
@@ -23,5 +23,8 @@ scene 00779 (/home/claude/emu/scene779.mp4): CHECK  lines 25, found 25, complete
   line   7  ok   start -8f  Yasuo: "Y-yeah..."
   line  21  ok   start -10f  Saki: "..."
   line   8  ok   start -9f  Yasuo: "Hmmm... J-just for today, let me off the hook!"
-  line  24  CUT  start -8f  Secretly, they felt the same: Yasuo and Saki. Hearing how Saki felt, Y
-  STRAY $ at frame 9180: Secretly, they felt the same: Yasuo and $
+  line  24  CUT  start -9f  Secretly, they felt the same: Yasuo and Saki. Hearing how Saki felt, Y
+  STRAY $ at frame 9152: Secretly, they felt the same: Yasuo and $
+MANUAL REVIEW (v0.9.46 capture scene779b): PASS. v0.9.45 cut the last line at "...make Saki happy" (fade end 9777);
+fixed by fade/scene-end deadlines in padprint. "?!" now printed and readable ~1.3 s. "STRAY $" = OCR of the S in "Saki".
+Script fix: line 24 "couldn't put his into words" -> "couldn't say how he truly felt".
