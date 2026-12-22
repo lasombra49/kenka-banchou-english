@@ -36,8 +36,7 @@ def compact_steps(t):
                 v = int(m.group(1))
                 if v == S: step = t[:i] + t[i + m.end():]; break          # speed already in effect
                 S = v; i += m.end(); continue
-            w = re.match(rb'`\$W([0-9]+)', t[i:])
-            if w and int(w.group(1)) + math.ceil(S / 2) <= WMAX: step = t[:i] + b'$W%d' % (int(w.group(1)) + math.ceil(S / 2)) + t[i + w.end():]; break
+            # (no backtick folding: the backtick keeps the half-width count before a code even, see evenrun.py)
             w = re.match(rb'\$W([0-9]+)\$W([0-9]+)', t[i:])
             if w and int(w.group(1)) + int(w.group(2)) <= WMAX:
                 step = t[:i] + b'$W%d' % (int(w.group(1)) + int(w.group(2))) + t[i + w.end():]; break
@@ -52,7 +51,8 @@ def pad_lead(e, add):
     m = LEAD.match(e)
     return wcode((wsum(m.group(1)) if m else 0) + add) + (e[m.end():] if m else e)
 def lead(t): m = LEAD.match(t); return wsum(m.group(1)) if m else 0
-def fits(rec, new): return 16 + len(new) + 1 <= rec[1]
+import evenrun
+def fits(rec, new): return 16 + len(new) + 1 <= rec[1] and evenrun.odd_codes(new) == 0
 def total(t): p, w, _, _ = ct.times(t); return p + w
 def visend(t):
     """frames from the line's start until its last character is printed"""

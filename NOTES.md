@@ -41,3 +41,10 @@ understood and every changed scene is checked in a capture with audio. Tools pad
 - tools/padclose.py: raises only the wait before $ED so EN closes when JP did (or 3 frames before the next text event).
 - 41 of 2765 lines have no event (game-logic triggered): left alone.
 - delta/ = v0.9.44 test build.
+
+## !! Even half-width run before every code (evenrun.py) - the REAL cause of literal "$W224"/"$" on screen
+The font draws half-width chars in pairs; a $ code is only recognised after an EVEN number of half-width chars
+since the last full-width char / line break. The backtick 0x60 is the filler that keeps it even. v0.9.41: 14680/14680
+codes obey it. v0.9.42 and v0.9.44/45-draft broke it by "folding" backticks into waits. Folding is removed;
+padwait.fits() now rejects any line with odd_codes() > 0. Never delete or add a backtick or ASCII char without re-checking.
+## v0.9.45: padprint.py - print at the Japanese pace (all $S x k, <=30) with the line done >= 0.75 s before the next event
