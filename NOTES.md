@@ -54,3 +54,9 @@ padwait.fits() now rejects any line with odd_codes() > 0. Never delete or add a 
   entries 766/767 (Motoyama scene, triggered from qa/states/gate_before_motoyama.p2s, PCSX2 2.9.243) to scene N-1/N.
 - Works: 757 (post-final-fight), 681 (Kikunaga). Froze: 603 (intro: needs the new-game setup; test it from New Game).
 - Trigger from the gate state: Return (close notice), Up 3s, Right 1s, Up 4s, Circle. F10 = capture with audio.
+
+## Known, accepted: double space after odd-length player names
+The player name is stored padded to an even length ("Yasuo " in RAM) because letters are drawn in pairs; the script's
+own space after $PS then shows as a wide gap ("Yasuo  couldn't", "Yasuo :"). Even-length names look normal.
+User decided (Dec 2026) to leave it: the proper fix is a code change in the name-drawing routine, which can't be
+verified without a full playthrough.
