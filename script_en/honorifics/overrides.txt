@@ -1,0 +1,91 @@
+# mocking: exaggerated -sama for a weakling
+605:14|Mister Hiroshi-sama=>Hiroshi-sama
+# outrage: the joke is that Hiroshi's friend is called WITHOUT an honorific (yobisute)
+605:21|by his first name!=>with no "-san"!||said the only one who can do that is his buddy Hiroshi!=>said only his/buddy Hiroshi gets to do that!
+# puffed-up: he gives HIMSELF -sama
+609:27|ok
+# shouted from a distance
+609:33|Mr. Otaaake=>Otake-saaan
+645:0|Hachiyaaa=>Hachiya-saaan
+675:23|Mr. Kikunagaaa=>Kikunaga-saaan
+711:8|M-Mr. Ishidaaa=>I-Ishida-saaan
+825:10|Reinaaa=>Reina-saaan
+# respect for one, friendly -kun for the brothers
+645:4|the Imais!=>Imai-kun and them!
+# sing-song, to her boyfriend
+665:3|Yoooichiii=>Yo-kuuun
+# (shortened to fit)
+619:18|Should we kill=>Do we kill
+659:12|Besides,=>And
+# needling her with a dragged-out -san
+651:48|Yasuko-san!=>Yasuko-saaan!
+661:5|Yasuko-san?=>Yasuko-saaan?
+# the title for the man, the bare name for the beaten "Kikunaga of the Big Four"
+675:22|ok
+# panicked shout
+683:18|$PS!=>$PS-kuuun!
+685:19|$PS!=>$PS-kuuun!
+# grovelling: from bare name to -san, then -sama
+715:12|$PS-san, sir!=>$PS-san!
+715:13|the great $PF-sama=>$PF-sama
+# hesitates before the -kun
+779:16|$PS...?=>$PS...-kun?
+783:13|$PS...?=>$PS...-kun?
+# proud, formal
+799:45|In that, at least,=>In that,
+# girlfriend's pet name
+803:31|Tetsu-chan, honey!=>Tetsu-chan!
+813:27|Tetsu-chan honey!=>Tetsu-chan!
+# name-dropping a feared man
+811:21|ok
+# drops the -san on purpose: "no, just Motoyama"
+815:35|ok
+# creepy, toying with her
+827:7|Now, Reina-chan sweetie=>Now, now, Reina-chan
+827:9|My Reina-chan sweetie=>My little Reina-chan
+# neighbours and townspeople: friendly
+7919:0.53|=The most popular guy's/gotta be {<N>}-kun.
+7947:0.10|={Reina-neechan}, you're/so pretty! Marry me!
+7947:0.25|=I wanna be grown-up like/{Reina-neechan}～
+7947:0.46|={<N>}-kun's so popular!/Don't you worry?
+# crew: respect for the leader
+7919:3.30|=Truth is, Yasuko-san's/kinda girly, y'know.
+7939:3.25|=Yasuko-san, y'know, is/seriously into you./
+7941:3.16|=At billiards Hachiya-san/is the best! I'm No. 2!/That guy's good at/everything, man～
+7942:3.26|=Dating Yasuko-san.../is that seriously a no?
+7978:0.50|=¤Heyyy, 'sup,/<N>-kun.
+7979:0.56|=¤Beatin' Otake-san.../You're good, <N>-kun.
+7979:0.61|=¤I heard the rumors!/That's <N>-kun!
+7979:0.81|=¤Hi, Reina-san! Things/peaceful at Kyokuto?
+7980:0.89|=¤Kiku-san gave his all.../so you give it yours!
+7981:0.38|=¤T-touch us, Iijima-san/won't let it slide!/
+7981:0.56|=¤Sweet-talked Iijima-san,/now you're cocky? Dork!/
+7981:0.58|=¤A guy like you...? What/does Iijima-san see?
+7981:0.73|=¤Iijima-san's still just/crazy about you...
+7981:0.76|=¤Poor Iijima-san... Just/go out with her already!
+7982:0.60|=¤The Imai-san brothers/are workin' hard too!
+# mocking: calls him "Mr. Uncool"
+7980:0.10|=¤Shabai-kun, need/somethin'? Hyahahaha!
+# the info broker's own nickname; -chan is his salesman's patter for everyone
+7986:0.0|I'm Chiba-chan=>I'm Chiba||"Good ol' Chiba-chan."=>"Chiba-chan."
+7986:0.25|=¤Yo! <N>-chan!/By the way.../that girl who said she/¤liked ya, <N>-chan.../how'd that turn out?/Huh? Why do I ask?/¤Well, if I don't keep/tabs on a big shot's/love life, I'm a failure/as an info broker!/Right? Heh heh
+7986:0.29|=¤You beat the [Kikunaga}...//Sure enough, <N>-chan/ain't no ordinary guy./I'm in awe.
+7986:0.50|that's <N>-chan for ya!=>that's our <N>-chan!
+# girlfriends about each other: warm
+7987:153|=¤¤I'll go with/Manami-chan...
+7988:98|=¤¤Oh, {<N>}～/Manami and Saki say/"Reina-chan, you got/prettier!" It's kinda/embarrassing... haha/...What do you think?
+7990:0|=¤¤Oh, {<N>}-kun...//Please... take good care/of Reina-chan.../
+7990:26|=¤Try to understand/Reina-chan more, okay?
+7990:27|=¤Even I can tell you/Reina-chan's cute.
+7993:0|=¤¤Oh, {<N>}-kun...//Please... take good care/of Manami-chan.../
+7993:47|=¤¤...Poor.../Manami-chan...
+# deep trust in his friend
+8002:28|He ain't a bad guy!=>He's no bad guy!
+# comforting him
+8043:9|nobody can do everything perfectly.=>nobody's perfect at everything.
+# shrugging
+8065:14|Who cares what happens to it=>Who cares what happens
+# belittling: turns "uncool" into a name
+8013:13|Shaba-boy=>Shaba-kun
+# late, frightened respect
+8072:0|Lady Ryoko-sama=>Ryoko-sama

@@ -60,3 +60,19 @@ The player name is stored padded to an even length ("Yasuo " in RAM) because let
 own space after $PS then shows as a wide gap ("Yasuo  couldn't", "Yasuo :"). Even-length names look normal.
 User decided (Dec 2026) to leave it: the proper fix is a code change in the name-drawing routine, which can't be
 verified without a full playthrough.
+
+## Honorifics version (separate patch, Dec 2026; same method as Kenka Bancho 2)
+- Normal patch untouched. script_en/honorifics/overrides.txt = hand-written lines with tone notes; the other .txt files there are
+  GENERATED lists of every line that differs. The engine (tools/honor.py) adds the suffix the Japanese uses to the English name.
+- Build: tools/build_honor.py pack_jp pack_en(v0.9.41) pack_base46(scriptfix) pack_hon -> tools/elfhonor.py en.elf hon.elf
+  -> tools/inject2.py copy_of_v1.1.iso pack_hon hon.elf -> tools/mkppf.py. All files still fit in their 2048-aligned disc slots.
+  Changed files are kept in honorifics/pack_changed_vs_v1.1.tar.xz.
+- Program change (honorifics only): the player's name keeps its half-cell filler in FRONT ("`Yasuo") so "-kun" follows directly.
+  Unit test: qa/honorifics/qa_elf.py. Old memory card saves ("Yasuo ") are converted when the character is created.
+- Patched ISO SHA-1 734dd2b07dc7b1ad7ca66fb9518ff515d24aad2c, ELF CRC 97FDAEDA (normal patch: BB39CE9F).
+
+## !! Two bugs found in public v1.1 (normal patch) - fixed in the honorifics version, NOT yet in the normal one
+1. padprint used cutrec.find, which skips some records, so in scenes 605, 747 (Goda final battle) and 805 lines were timed with
+   a neighbour's event. Effect: 3 lines are replaced up to 0.5 s before they finish printing (747 lines 14 and 37, 805 line 47).
+2. Side events 8006, 8013, 8025, 8039, 8060: 4 animation offsets were not moved when the text grew.
+Fixed files ready: honorifics/pack_normal_v1.2_fixes.tar.xz (tools/build_v12.py). Waiting for the user's go-ahead.
