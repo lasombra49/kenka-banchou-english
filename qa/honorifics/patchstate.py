@@ -13,6 +13,8 @@ for i in z.infolist():
         for x in (b'Yasuo`',b'Yasuo '):
             p=b.find(b'\0'+x+b'\0')
             while p>=0: print('name',hex(p+1)); b[p+1:p+7]=b'`Yasuo'; p=b.find(b'\0'+x+b'\0',p+1)
+        sys.path.insert(0,'/home/claude/w/tools'); import iso9660                     # new BAN_PACK.TBL
+        f=open('/home/claude/w/hon.iso','rb'); L={p:(l,q) for p,l,q,_ in iso9660.walk(f)}; l,q=L['/DATA/BAN_PACK.TBL']; f.seek(l*2048); t=f.read(q); b[0x38E300:0x38E300+q]=t
         print('code words',c); b=bytes(b)
     out.writestr(i.filename,b)
 out.close()

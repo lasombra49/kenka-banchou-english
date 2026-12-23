@@ -7,14 +7,16 @@ LIM = lambda n, k: 48 if k == 'rec' else (32 if n == 7976 else 24)
 sh = lambda s: H.clean(s).replace('\ue100', '<N>').replace('\r\n', '/').replace('\n', '/').replace('\ue001', '{').replace('\ue003', '[').replace('\ue000', '}')
 ITEMS = [('Ryoko Hair', 'Ryoko-san Hair'), ('Chiba Hair', 'Chiba-chan Hair'), ('Ryoko', 'Ryoko-san'), ('Chiba', 'Chiba-chan'), ("Ryoko's Squashed Shoes", "Ryoko-san's Flat Shoes")]
 def odd(b):
-    """codes after an odd number of letters (both kinds of code)"""
+    """codes and line breaks after an odd number of letters"""
     u, _ = H.to_u(b); bad = 0
-    for l in re.split('\r?\n', u):
+    ls = re.split('\r?\n', u)
+    for ln, l in enumerate(ls):
         i = run = 0
         while i < len(l):
             m = H.CTL.match(l, i)
             if m: bad += run % 2; i = m.end(); continue
-            run = 0 if ord(l[i]) > 0xff and not '\uff61' <= l[i] <= '\uff9f' else run + 1; i += 1
+            run += not (ord(l[i]) > 0xff and not '\uff61' <= l[i] <= '\uff9f'); i += 1
+        if ln < len(ls) - 1: bad += run % 2
     return bad
 def main(pj, pe, pb, out):
     os.makedirs(out, exist_ok=True); rd = lambda p: open(p, 'rb').read()

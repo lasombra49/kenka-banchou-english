@@ -9,7 +9,7 @@ args = sys.argv[2:]; i = 0
 while i < len(args):
     k = args[i]; i += 1
     if k.startswith('sleep'): time.sleep(float(k[5:])); continue
-    hold = 0.12
+    k = {'L2key': '1', 'R2key': '3'}.get(k, k); hold = 0.12
     if i < len(args) and args[i].replace('.', '').isdigit(): hold = float(args[i]); i += 1
     kc = X.XKeysymToKeycode(d, X.XStringToKeysym(k.encode()))
     T.XTestFakeKeyEvent(d, kc, 1, 0); X.XFlush(d); time.sleep(hold); T.XTestFakeKeyEvent(d, kc, 0, 0); X.XFlush(d); time.sleep(0.15)

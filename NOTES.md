@@ -69,10 +69,15 @@ verified without a full playthrough.
   Changed files are kept in honorifics/pack_changed_vs_v1.1.tar.xz.
 - Program change (honorifics only): the player's name keeps its half-cell filler in FRONT ("`Yasuo") so "-kun" follows directly.
   Unit test: qa/honorifics/qa_elf.py. Old memory card saves ("Yasuo ") are converted when the character is created.
-- Patched ISO SHA-1 734dd2b07dc7b1ad7ca66fb9518ff515d24aad2c, ELF CRC 97FDAEDA (normal patch: BB39CE9F).
+- Patched ISO SHA-1 38b5e18843a151f3fd8bbed5dd07157b01718c75, ELF CRC B4BD7137 (normal patch: BB39CE9F).
 
 ## !! Two bugs found in public v1.1 (normal patch) - fixed in the honorifics version, NOT yet in the normal one
 1. padprint used cutrec.find, which skips some records, so in scenes 605, 747 (Goda final battle) and 805 lines were timed with
    a neighbour's event. Effect: 3 lines are replaced up to 0.5 s before they finish printing (747 lines 14 and 37, 805 line 47).
 2. Side events 8006, 8013, 8025, 8039, 8060: 4 animation offsets were not moved when the text grew.
 Fixed files ready: honorifics/pack_normal_v1.2_fixes.tar.xz (tools/build_v12.py). Waiting for the user's go-ahead.
+
+## Letter-pair rule, corrected (probe lines on screen, scene 785)
+Count half-width characters from the last line break; full-width characters do NOT restart the count. A $ code AND a line
+break are only recognised at an even count (odd line break = two checker boxes, codes after it print as text).
+v1.1: 0 exceptions in ~10,000 line breaks. tools/evenrun.py and build_honor.odd() check this.

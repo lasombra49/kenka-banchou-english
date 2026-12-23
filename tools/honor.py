@@ -117,8 +117,9 @@ NAMEC = re.compile(r'\$[PH][SF]|\ue100')
 def repair(s, nl):
     """letters are drawn two per cell: a code is only read after an even number of letters. Rebuild all fillers (`)."""
     out = []
-    for L in s.replace('`', '').split(nl):
-        if nl == '\n': L = L.rstrip(' ')
+    ls = s.replace('`', '').split(nl)
+    for ln, L in enumerate(ls):
+        L = L.rstrip(' ')
         o = ''; i = 0; run = 0; rs = 0                  # rs = where the current run of letters starts in o
         while i < len(L):
             m = CTL.match(L, i)
@@ -134,9 +135,9 @@ def repair(s, nl):
                 o += m[0]; i = m.end(); rs = len(o)
                 continue
             c = L[i]
-            if ord(c) > 0xff and not '\uff61' <= c <= '\uff9f': run = 0; o += c; rs = len(o)
+            if ord(c) > 0xff and not '\uff61' <= c <= '\uff9f': o += c          # full-width characters do NOT restart the count (probe, scene 785)
             else: run += 1; o += c
             i += 1
-        if run % 2 and nl == '\n': o += ' '
+        if run % 2 and (nl == '\n' or ln < len(ls) - 1): o += ' '         # a line break needs an even count as well (seen in scene 685)
         out.append(o)
     return nl.join(out)

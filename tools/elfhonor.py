@@ -108,15 +108,33 @@ out:
 jr $ra
 nop
 """
+# the hero is created from the saved name: convert the saved copy too (cutscenes read that one), then copy it
+BOTH = """
+addiu $sp, $sp, -0x20
+sw $ra, 0($sp)
+sw $a0, 4($sp)
+sw $a1, 8($sp)
+move $a0, $a1
+jal 0x25D4C0
+nop
+lw $a0, 4($sp)
+lw $a1, 8($sp)
+jal 0x25D4C0
+nop
+lw $ra, 0($sp)
+jr $ra
+addiu $sp, $sp, 0x20
+"""
 def asm(src, at):
     code, _ = Ks(KS_ARCH_MIPS, KS_MODE_MIPS32 + KS_MODE_LITTLE_ENDIAN).asm('.set noreorder\n' + src, at); return bytes(code)
 def patch(d):
-    d = bytearray(d); A = asm(FRONT, 0x25D4C0); B = asm(FULL, 0x25D600)
-    assert 0x25D4C0 + len(A) <= 0x25D600 and 0x25D600 + len(B) <= 0x25D800, (len(A), len(B))
-    for at, c in ((0x25D4C0, A), (0x25D600, B)):
+    d = bytearray(d); A = asm(FRONT, 0x25D4C0); B = asm(FULL, 0x25D600); C = asm(BOTH, 0x25D700)
+    assert 0x25D4C0 + len(A) <= 0x25D600 and 0x25D600 + len(B) <= 0x25D700 and 0x25D700 + len(C) <= 0x25D800, (len(A), len(B))
+    for at, c in ((0x25D4C0, A), (0x25D600, B), (0x25D700, C)):
         assert not any(d[off(at):off(at) + len(c)]), hex(at); d[off(at):off(at) + len(c)] = c
     def call(at, old, new):
         assert struct.unpack_from('<I', d, off(at))[0] == 0x0C000000 | old >> 2, hex(at); struct.pack_into('<I', d, off(at), 0x0C000000 | new >> 2)
-    for at in (0x178e7c, 0x178e90, 0x178eb0, 0x178ec0, 0x178ee0, 0x178eec, 0x17952c, 0x179538): call(at, 0x25D400, 0x25D4C0)
+    for at in (0x178e7c, 0x178e90, 0x178eb0, 0x178ec0, 0x178ee0, 0x178eec): call(at, 0x25D400, 0x25D4C0)
+    for at in (0x17952c, 0x179538): call(at, 0x25D400, 0x25D700)
     call(0x25d808, 0x113990, 0x25D600); return bytes(d)
 if __name__ == '__main__': open(sys.argv[2], 'wb').write(patch(open(sys.argv[1], 'rb').read()))

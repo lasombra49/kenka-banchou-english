@@ -16,7 +16,7 @@ What is different
 
 You need: your own copy of the Japanese game as an ISO image.
   Original ISO SHA-1: 7d4535b91eca190ad2ec68bda046dd4b511b6f0b  (4,438,917,120 bytes)
-  Patched  ISO SHA-1: 734dd2b07dc7b1ad7ca66fb9518ff515d24aad2c
+  Patched  ISO SHA-1: 38b5e18843a151f3fd8bbed5dd07157b01718c75
 
 How to apply (work on a COPY of your ISO - patching changes the file in place):
   Option A: PPF-O-Matic (Windows) or any PPF 3.0 patcher -> select the ISO and KenkaBancho_EN_Honorifics.ppf, Apply.

@@ -5,7 +5,7 @@ rewrites entries 766/767 (the Motoyama scene, triggered from the gate save state
 usage: scenejump.py N [build.iso]   -> writes ~/.config/PCSX2/cheats/<CRC>.pnach (N=767 = normal scene)"""
 import sys, os
 sys.path.insert(0, os.path.dirname(__file__)); import pack
-TABLE = 0x0038E310; HOST = 767; CRC = os.environ.get('KB_CRC', 'BB39CE9F')      # honorifics version: 97FDAEDA
+TABLE = 0x0038E310; HOST = 767; CRC = os.environ.get('KB_CRC', 'BB39CE9F')      # honorifics version: B4BD7137
 def pnach(n, iso):
     f, dl, ent = pack.read(iso); f.close()
     lines = [f'gametitle=Kenka Bancho scene test -> {n:05d}']
