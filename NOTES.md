@@ -40,7 +40,7 @@ understood and every changed scene is checked in a capture with audio. Tools pad
   Verified frame-exact on the intro (qa/intro_v0.9.41_linetimes.txt vs qa/intro_v0.9.44_linetimes.txt, qa/linetimes.py).
 - tools/padclose.py: raises only the wait before $ED so EN closes when JP did (or 3 frames before the next text event).
 - 41 of 2765 lines have no event (game-logic triggered): left alone.
-- delta/ = v0.9.46 test build. Build: scriptfix (pack_en->pack_base46), padprint (pack_base46->pack_print), inject both.
+- delta/ was v0.9.46 here (now v1.2, see the end). Build: scriptfix (pack_en->pack_base46), padprint (pack_base46->pack_print), inject both.
 
 ## !! Even half-width run before every code (evenrun.py) - the REAL cause of literal "$W224"/"$" on screen
 The font draws half-width chars in pairs; a $ code is only recognised after an EVEN number of half-width chars
@@ -71,13 +71,18 @@ verified without a full playthrough.
   Unit test: qa/honorifics/qa_elf.py. Old memory card saves ("Yasuo ") are converted when the character is created.
 - Patched ISO SHA-1 38b5e18843a151f3fd8bbed5dd07157b01718c75, ELF CRC B4BD7137 (normal patch: BB39CE9F).
 
-## !! Two bugs found in public v1.1 (normal patch) - fixed in the honorifics version, NOT yet in the normal one
+## Two bugs found in public v1.1 (normal patch) - fixed in the honorifics version and in v1.2
 1. padprint used cutrec.find, which skips some records, so in scenes 605, 747 (Goda final battle) and 805 lines were timed with
    a neighbour's event. Effect: 3 lines are replaced up to 0.5 s before they finish printing (747 lines 14 and 37, 805 line 47).
 2. Side events 8006, 8013, 8025, 8039, 8060: 4 animation offsets were not moved when the text grew.
-Fixed files ready: honorifics/pack_normal_v1.2_fixes.tar.xz (tools/build_v12.py). Waiting for the user's go-ahead.
+Fixed in v1.2 (Dec 23, 2026): tools/build_v12.py, 8 pack files; only $S speeds / $W waits and animation offsets change.
 
 ## Letter-pair rule, corrected (probe lines on screen, scene 785)
 Count half-width characters from the last line break; full-width characters do NOT restart the count. A $ code AND a line
 break are only recognised at an even count (odd line break = two checker boxes, codes after it print as text).
 v1.1: 0 exceptions in ~10,000 line breaks. tools/evenrun.py and build_honor.odd() check this.
+
+## Current state (Dec 23, 2026)
+- delta/ = v1.2 normal patch, ISO SHA-1 82c067c6e92c37fb02c3b651095d3bdb1f12f092 (same program as v1.1, CRC BB39CE9F).
+- Honorifics from the repo alone: apply delta/ -> unpack honorifics/pack_changed_vs_v1.1.tar.xz -> tools/elfhonor.py on the disc's
+  ELF -> tools/inject2.py. Gives 38b5e18843a151f3fd8bbed5dd07157b01718c75 (checked, also on top of v1.2).

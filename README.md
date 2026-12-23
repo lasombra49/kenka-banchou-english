@@ -27,6 +27,7 @@ terms (bancho, shabazo, menchi beam, taiman) stay romanized and are explained in
 |---|---|
 | `delta/` | The current English disc stored as a compact difference against the Japanese ISO (`tools/isodelta.py`). |
 | `tools/` | Python tools: ISO9660 and `BAN_PACK` pack reading, cutscene text records, PPF 3.0 maker, injector. |
+| `script_en/honorifics/`, `honorifics/` | The honorifics version: every line that differs, and its changed files. |
 | `release/` | The README shipped with each release, with the full change history. |
 | `qa/` | Headless PCSX2 test helpers and check records. |
 | `NOTES.md` | Working notes: file formats, build steps, and decisions with their reasons. |
