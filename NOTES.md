@@ -86,3 +86,4 @@ v1.1: 0 exceptions in ~10,000 line breaks. tools/evenrun.py and build_honor.odd(
 - delta/ = v1.2 normal patch, ISO SHA-1 82c067c6e92c37fb02c3b651095d3bdb1f12f092 (same program as v1.1, CRC BB39CE9F).
 - Honorifics from the repo alone: apply delta/ -> unpack honorifics/pack_changed_vs_v1.1.tar.xz -> tools/elfhonor.py on the disc's
   ELF -> tools/inject2.py. Gives 38b5e18843a151f3fd8bbed5dd07157b01718c75 (checked, also on top of v1.2).
+- The honorifics patch is numbered v1.2 to match the normal one (first test zip was called v1.1; the patched disc is identical).
