@@ -9,6 +9,16 @@ no game you can play; you need your own copy of the Japanese game as an ISO.
 **Found a bug?** [Report it](../../issues/new): untranslated text, typos, text running out of a box, graphics glitches,
 crashes. A screenshot and a memory card save (`Mcd001.ps2`) help most.
 
+## Two versions
+
+| Patch | Names | Example |
+|---|---|---|
+| Normal (`KenkaBancho_EN`) | Natural English, honorifics dropped except senpai | "Mr. Tashiro" |
+| Honorifics (`KenkaBancho_EN_Honorifics`) | Keeps the honorific the Japanese line uses | "Tashiro-san" |
+
+Apart from the honorifics, the two are the same. You only need one: apply it to a clean copy of the original ISO, not on
+top of the other one or an older version.
+
 ## What's translated
 
 - Story, every cutscene, phone calls, girlfriend scenes, carry-the-elder requests and the tanka battles
@@ -18,14 +28,14 @@ crashes. A screenshot and a memory card save (`Mcd001.ps2`) help most.
 - The opening movie narration and the two subtitled movies
 - Choice bubbles allow 24 half-width letters, so English options are not cut
 
-Style: names are family name first (Tanaka Yasuo), honorifics are dropped except senpai, and the game's own slang
+Style: names are family name first (Tanaka Yasuo), and the game's own slang
 terms (bancho, shabazo, menchi beam, taiman) stay romanized and are explained in the Bancho Dictionary.
 
 ## What's here
 
 | Path | What it is |
 |---|---|
-| `delta/` | The current English disc stored as a compact difference against the Japanese ISO (`tools/isodelta.py`). |
+| `delta/` | The current English disc (normal version) stored as a compact difference against the Japanese ISO (`tools/isodelta.py`). |
 | `tools/` | Python tools: ISO9660 and `BAN_PACK` pack reading, cutscene text records, PPF 3.0 maker, injector. |
 | `script_en/honorifics/`, `honorifics/` | The honorifics version: every line that differs, and its changed files. |
 | `release/` | The README shipped with each release, with the full change history. |
@@ -44,6 +54,8 @@ python3 tools/isodelta.py apply "Kenka Banchou (Japan).iso" delta/ KenkaBancho_E
 sha1sum KenkaBancho_EN.iso       # must match "sha1" in delta/layout.json
 python3 tools/mkppf.py "Kenka Banchou (Japan).iso" KenkaBancho_EN.iso KenkaBancho_EN.ppf "Kenka Bancho English"
 ```
+
+This gives the normal version. To turn that ISO into the honorifics version, see "Current state" in `NOTES.md`.
 
 ## Licence
 
